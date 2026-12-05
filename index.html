@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Neha Music Player</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="brand"><span class="brand-icon">♫</span><div><b>NEHA</b><small>MUSIC PLAYER</small></div></div>
+    <p class="nav-label">LIBRARY</p>
+    <button class="nav active" id="allBtn">▤ &nbsp; All songs</button>
+    <button class="nav" id="favBtn">♡ &nbsp; Favourites</button>
+    <div class="sidebar-bottom">Your music, your space.</div>
+  </aside>
+  <main>
+    <header><div><p class="eyebrow">YOUR PERSONAL SOUNDTRACK</p><h1>Music Library</h1></div><label class="add-btn">＋ Add songs<input id="fileInput" type="file" accept="audio/*" multiple hidden></label></header>
+    <section class="welcome"><div><p class="eyebrow">NOW PLAYING, YOUR WAY</p><h2>Every song<br>has a place.</h2><p class="sub">Choose a track and make the moment yours.</p></div><div class="disc">♫</div></section>
+    <section class="library-head"><div><h2 id="listTitle">All songs</h2><span id="songCount">0 tracks</span></div><input id="search" type="search" placeholder="⌕  Search songs..."></section>
+    <div class="table-head"><span>TRACK</span><span>FAVOURITE</span><span>PLAY</span></div>
+    <div id="songList" class="song-list"><div class="empty">♫<b>Your library is empty</b><span>Add audio files from your PC to get started.</span></div></div>
+    <footer class="player">
+      <div class="current"><div class="mini-art">♫</div><div><b id="nowTitle">Nothing playing</b><small id="nowArtist">Choose a song</small></div></div>
+      <div class="controls"><div class="buttons"><button id="shuffle" title="Shuffle">⤨</button><button id="prev" title="Previous">◀</button><button id="toggle" class="play" title="Play">▶</button><button id="next" title="Next">▶</button><button id="repeat" title="Repeat">↻</button></div><div class="timeline"><span id="elapsed">0:00</span><input id="progress" type="range" min="0" max="100" value="0"><span id="duration">0:00</span></div></div>
+      <div class="volume">♪ <input id="volume" type="range" min="0" max="1" step=".01" value=".8"></div>
+    </footer>
+  </main>
+</div>
+<audio id="audio"></audio><script src="app.js"></script>
+</body></html>
