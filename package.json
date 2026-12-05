@@ -1,0 +1,19 @@
+{
+  "name": "neha-music-player",
+  "version": "1.0.0",
+  "description": "A simple desktop music player",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build:win": "electron-builder --win nsis"
+  },
+  "devDependencies": {
+    "electron": "^35.0.0",
+    "electron-builder": "^26.0.0"
+  },
+  "build": {
+    "appId": "com.neha.musicplayer",
+    "productName": "Neha Music Player",
+    "win": { "target": "nsis" }
+  }
+}
